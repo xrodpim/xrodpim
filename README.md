@@ -88,6 +88,12 @@ Decentralized medical record system built with Rust and Substrate.
 
 ---
 
+## 🤝 Selected Contribution
+
+- Contributed to **Info-chain-mvp**, a blockchain-based decentralized medical record system developed with Rust, Substrate, and Polkadot SDK, focused on secure and privacy-preserving patient data management.
+
+---
+
 ## 💡 What I Bring
 
 - 28+ years of software engineering experience
