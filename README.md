@@ -22,6 +22,8 @@
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 ![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF9900?style=flat&logo=amazonaws&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![AWS IoT Core](https://img.shields.io/badge/AWS_IoT_Core-FF9900?style=flat&logo=amazonaws&logoColor=white)
 
 ---
 
@@ -77,9 +79,9 @@ Decentralized medical record system built with Rust and Substrate.
 
 ## 💼 Professional Highlights
 
-- 📡 Improved **OLT GPON performance** by implementing a distributed architecture using RabbitMQ, significantly increasing ONU registration efficiency under high load
+- 📡 Improved **OLT GPON performance** by implementing a message ingestion API using RabbitMQ, significantly improving ONU registration performance under high load.
 - 📞 Experience with telecom charging systems (**Ericsson CCN - Charge Control Node**)
-- 🛰️ Strong background in telecom protocols and infrastructure (5G, SIP, OpenSIPS)
+- 🛰️ Background in telecom protocols and infrastructure (5G, SIP, OpenSIPS, SNMP, TR-069)
 - 🏭 Worked with **Cognex vision systems** in industrial environments (LG production line)
 - ⚙️ Experience integrating **hardware, network devices, and backend systems**
 - ☁️ Hands-on experience with AWS services (SQS, Lambda, EC2, S3, API Gateway, IoT Core)
@@ -88,7 +90,7 @@ Decentralized medical record system built with Rust and Substrate.
 
 ## 💡 What I Bring
 
-- 25+ years of software engineering experience
+- 28+ years of software engineering experience
 - Deep expertise in **telecommunications and distributed systems**
 - Ability to bridge **low-level hardware interaction and high-level backend systems**
 - Strong focus on **performance, scalability, and real-world problem solving**
